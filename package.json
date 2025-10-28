@@ -1,0 +1,22 @@
+{
+  "name": "thoughtful-package-sorter",
+  "version": "1.0.0",
+  "description": "Package sorting solution for Thoughtful Automation robotics system",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["robotics", "automation", "sorting"],
+  "author": "michael-wojcik",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.11",
+    "@types/node": "^20.10.6",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "typescript": "^5.3.3"
+  }
+}
